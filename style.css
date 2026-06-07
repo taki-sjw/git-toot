@@ -1,0 +1,49 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 100%;
+    font-style: normal;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 150px;
+    background-image: url(img/Watch\ Cartoon\ Network\ Shows\ _\ HBO\ Max.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.wrapper{
+    backdrop-filter: blur(30px);
+    padding:3rem;
+    border-radius: 40px;
+    box-shadow: 5px 5px rgb(147, 180, 194);
+}
+
+.inputBox{
+    margin-bottom:1rem;
+}
+
+.inputBox input{
+    height: 2rem;
+    border-radius: 10px;
+    border:none;
+    background-color: whitesmoke;
+    padding-left:1rem;
+}
+
+.logintext{
+    text-align: center;
+}
+
+.buttombox{
+    display:flex;
+    justify-content: center;
+}
+
+.buttombox button{
+    width: 6rem;
+    height: 2rem;
+    border-radius: 10px;
+    border:none;
+    font-size: 1rem;
+    font-weight: bold;
+}
